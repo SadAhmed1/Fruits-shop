@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="98ca8ca2-064d-48d5-93de-62cdfd84f900" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dart File" />
+      </list>
+    </option>
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/bin/live_test.dart" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="2zi7Cv5J6plAZYjloSEkX7jATLp" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Dart Command Line App.Interface.dart.executor": "Run",
+    "Dart Command Line App.Student_management_system.dart (1).executor": "Run",
+    "Dart Command Line App.Student_management_system.dart (2).executor": "Run",
+    "Dart Command Line App.Student_management_system.dart (3).executor": "Run",
+    "Dart Command Line App.class.dart.executor": "Run",
+    "Dart Command Line App.dart_modul.dart.executor": "Run",
+    "Dart Command Line App.dart_practice.dart.executor": "Run",
+    "Dart Command Line App.df.dart.executor": "Run",
+    "Dart Command Line App.dfgh.dart.executor": "Run",
+    "Dart Command Line App.first_project.dart.executor": "Run",
+    "Dart Command Line App.live_test.dart.executor": "Run",
+    "Dart Command Line App.loop.dart.executor": "Run",
+    "Dart Command Line App.module_5_assignment.dart.executor": "Run",
+    "Dart Command Line App.user_input.dart.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "last_opened_file_path": "D:/dart_modul/bin/test_ass",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\dart_modul\bin\test_ass" />
+      <recent name="D:\dart_modul\bin" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\dart_modul\bin\Final_assignment" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Dart Command Line App.live_test.dart">
+    <configuration name="Interface.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/bin/Module_5_Assignment/Interface.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Student_management_system.dart (1)" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/bin/Module_5_Assignment/Student_management_system.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Student_management_system.dart (3)" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/bin/test_ass/Student_management_system.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="dart_modul.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application">
+      <option name="filePath" value="$PROJECT_DIR$/bin/dart_modul.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="dart_practice.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/bin/dart_master_practice/dart_practice.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="live_test.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/bin/live_test.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Dart Command Line App.live_test.dart" />
+        <item itemvalue="Dart Command Line App.Student_management_system.dart (1)" />
+        <item itemvalue="Dart Command Line App.Student_management_system.dart (3)" />
+        <item itemvalue="Dart Command Line App.Interface.dart" />
+        <item itemvalue="Dart Command Line App.dart_practice.dart" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="98ca8ca2-064d-48d5-93de-62cdfd84f900" name="Changes" comment="" />
+      <created>1752201916919</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752201916919</updated>
+    </task>
+    <servers />
+  </component>
+</project>
